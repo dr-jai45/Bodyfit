@@ -1,0 +1,10 @@
+{
+  "name": "BODYFIT – Personal Fitness Coach",
+  "short_name": "BODYFIT",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#10141c",
+  "theme_color": "#10141c",
+  "description": "Dein persönlicher Trainings-, Ernährungs- und Fortschrittscoach."
+}
